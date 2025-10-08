@@ -1,7 +1,7 @@
 # Đặt giá trị mặc định cho phiên bản nếu không có tệp version.txt
 ARG APP_VERSION=latest
 
-FROM python:3.13-slim
+FROM python:3.14-slim
 
 # Cài đặt các gói phụ thuộc
 RUN apt-get update && apt-get install -y --no-install-recommends \
